@@ -1,7 +1,9 @@
+// src/lib/db.ts
 import mongoose, { Mongoose } from "mongoose";
-
 const MONGODB_URI = process.env.MONGODB_URI as string;
 const DB_NAME = process.env.MONGODB_DBNAME as string;
+
+
 
 
 if (!MONGODB_URI || !DB_NAME) {
